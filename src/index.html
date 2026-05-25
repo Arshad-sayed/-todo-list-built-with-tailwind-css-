@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo list</title>
+     <link href="output.css" rel="stylesheet">
+</head>
+
+<body
+    class=" bg-[linear-gradient(90deg,_#00C9FF_0%,_#92FE9D_100%)] h-screen  flex min-h-screen justify-center items-center ">
+
+    <div id="container" class="bg-white/90 backdrop-blur-md  w-[380px] min-h-[500px] p-6 rounded-2xl shadow-2xl ">
+        <h1 class="text-center text-3xl font-bold m-6 text-gray-800  "> Todo-list</h1>
+
+        <div id="inputfeild" class="flex  mt-4 gap-3  justify-between">
+            <input id="todoInput" type="text" placeholder="add a new task ✍️"
+                class=" flex-1 bg-gray-100 text-black px-4 py-3 rounded-xl outline-none  border border-transparent focus:border-blue-500   focus:ring-2 focus:ring-blue-200 transition  ">
+            <button id="add-task-Btn"
+                class=" bg-orange-500 hover:bg-orange-600 transition text-white font-semibold  px-5 py-3 rounded-xl  ">Add
+                task</button>
+        </div>
+
+        <div id="task-container" class="mt-6 space-y-3" ></div>
+
+        <!-- <div id="list"
+            class="flex items-center justify-between bg-gray-100 mt-4 p-4 rounded-xl shadow-sm  hover:shadow-md transition space-y-3  ">
+            <p class="text-black  ">watch videos </p>
+            <button 
+                class=" bg-orange-500 hover:bg-orange-600 transition   font-medium   rounded-lg py-2  text-white  px-4  "  id="deleteBtn" >Delete</button>
+        </div> -->
+
+        <!-- <div id="TodoList"
+            class="flex items-center justify-between bg-gray-100 mt-4 p-4 rounded-xl shadow-sm  hover:shadow-md transition space-y-3  ">
+            <p class="text-black  ">Go to gym </p>
+            <button 
+                class=" bg-orange-500 hover:bg-orange-600 transition   font-medium   rounded-lg py-2  text-white  px-4  ">Delete</button>
+        </div> -->
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+
+</html>
